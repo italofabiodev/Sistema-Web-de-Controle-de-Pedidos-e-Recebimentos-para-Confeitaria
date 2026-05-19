@@ -126,13 +126,13 @@ pip install -r requirements.txt
 python app.py
 ```
 
-A aplicação estará disponível em: **http://localhost:5000**
+A aplicação estará disponível em: **[http://localhost:5000](https://sistema-web-de-controle-de-pedidos.vercel.app/)**
 
 ## 🚀 Como Usar
 
 ### Primeiro Acesso
 
-1. **Abrir no navegador:** http://localhost:5000
+1. **Abrir no navegador:**[ http://localhost:5000](https://sistema-web-de-controle-de-pedidos.vercel.app/)
 2. **Você verá o Dashboard** com resumo das vendas
 
 ### Criar um Cliente
